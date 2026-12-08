@@ -26,4 +26,3 @@ spec:
         summary: "Pod restart detected in namespace {{ $labels.namespace }}"
         description: "Pod {{ $labels.pod }} in namespace {{ $labels.namespace }} has restarted {{ $value }} times"
 
-
