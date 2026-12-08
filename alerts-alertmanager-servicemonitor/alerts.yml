@@ -27,5 +27,4 @@ spec:
         description: "Pod {{ $labels.pod }} in namespace {{ $labels.namespace }} has restarted {{ $value }} times"
 
 
-
       
